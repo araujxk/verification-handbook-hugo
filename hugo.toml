@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Journalist Verification Kit"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Steps and tools for checking a photo's origin before it goes in a story."
